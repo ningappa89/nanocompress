@@ -75,7 +75,7 @@ Design principles, not slogans:
 Not yet published to PyPI. Install from source:
 
 ```bash
-git clone https://github.com/ningappa89/nanocompress.git
+git clone https://github.com/PLACEHOLDER_USERNAME/nanocompress.git
 cd nanocompress
 pip install -e .
 ```
@@ -103,6 +103,13 @@ Options:
 compress(text, kind="auto")       # "auto" | "python" | "json" | "logs"
 compress(text, profile="balanced") # "safe" | "balanced" | "aggressive"
 ```
+
+## Examples
+
+- [`examples/manual_use/`](examples/manual_use/) — calling `compress()` directly in your own script, no integration needed.
+- [`examples/claude_code/`](examples/claude_code/) — a `PostToolUse` hook that runs NanoCompress automatically on every tool call. **Not officially maintained** — it's a working starting point with known caveats documented in its README (Claude Code's hook schema for rewriting tool output has some version- and field-naming inconsistencies; the hook is written to fail safe if anything doesn't match).
+
+Other integrations (LangChain, OpenAI Agents SDK, etc.) aren't built yet. If you need one, open an issue — that's what decides what gets added next, not speculation about what might be popular.
 
 ## MCP
 
