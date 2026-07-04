@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.venv/
+venv/
+*.log
+
+# benchmark sample files pulled from external repos — not part of the package
+sample*.py
+sample*.json
+sample*.log

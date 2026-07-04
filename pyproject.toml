@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nanocompress"
+version = "0.1.0"
+description = "Reduces verbose tool output before it reaches an LLM, while preserving the information developers need."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+    { name = "NanoCompress contributors" }
+]
+keywords = ["llm", "agents", "context", "tokens", "mcp"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = []
+
+[project.optional-dependencies]
+mcp = ["mcp>=0.1.0"]
+test = ["pytest>=7.0"]
+
+[project.urls]
+Homepage = "https://github.com/ningappa89/nanocompress"
+Issues = "https://github.com/ningappa89/nanocompress/issues"
+
+[tool.setuptools.packages.find]
+include = ["nanocompress*"]
